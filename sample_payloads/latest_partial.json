@@ -1,0 +1,15 @@
+{
+  "site_id": "S042",
+  "timestamp": 1719763200,
+  "devices": [
+    {
+      "device_id": "INV-1",
+      "type": "inverter",
+      "measurements": {
+        "pv_power_w": 4210,
+        "grid_power_w": -1200,
+        "battery_power_w": 800
+      }
+    }
+  ]
+}

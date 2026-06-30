@@ -1,0 +1,26 @@
+{
+  "site_id": "S001",
+  "timestamp": 1719763200,
+  "devices": [
+    {
+      "device_id": "INV-1",
+      "type": "inverter",
+      "measurements": {
+        "battery_soc_pct": 87.5,
+        "pv_power_w": 4210,
+        "grid_power_w": -1200,
+        "battery_power_w": 800
+      }
+    },
+    {
+      "device_id": "INV-2",
+      "type": "inverter",
+      "measurements": {
+        "battery_soc_pct": 91.2,
+        "pv_power_w": 3980,
+        "grid_power_w": -900,
+        "battery_power_w": 650
+      }
+    }
+  ]
+}
